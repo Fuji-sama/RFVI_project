@@ -1,0 +1,22 @@
+
+D-FIRE — REVUE INITIALE DES ANNOTATIONS
+
+Projet : Détection précoce de fumée et de feu de forêt
+Classes : 0 = smoke ; 1 = fire
+
+Volumes annoncés lors de la vérification initiale :
+- Train : 14 122 images et 14 122 fichiers d'annotations
+- Validation : 3 099 images et 3 099 fichiers d'annotations
+- Test : 4 306 images et 4 306 fichiers d'annotations
+- Total : 21 527 images et 21 527 fichiers d'annotations
+
+Inspection manuelle initiale de quatre fichiers :
+- WEB01324 : annotation vide
+- WEB04023 : 2 annotations smoke et 1 annotation fire
+- WEB05627 : 1 annotation smoke et 5 annotations fire
+- WEB05567 : 1 annotation smoke et 4 annotations fire
+
+Limite : cette inspection manuelle ne porte que sur quatre fichiers.
+L'analyse quantitative complète est enregistrée séparément dans class_distribution.csv.
+Les nombres de fichiers seuls ne prouvent pas que toutes les annotations sont correctes.
+Aucun entraînement de modèle n'a été effectué.

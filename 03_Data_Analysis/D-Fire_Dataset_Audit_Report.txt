@@ -1,0 +1,47 @@
+
+D-FIRE DATASET — INTEGRITY AUDIT REPORT
+
+Total images: 21,527
+
+TRAIN:
+Images: 14,122
+Labels: 14,122
+Empty annotations: 6,458
+Smoke objects: 7,794
+Fire objects: 9,638
+Invalid annotation lines: 0
+
+VALIDATION:
+Images: 3,099
+Labels: 3,099
+Empty annotations: 1,375
+Smoke objects: 1,756
+Fire objects: 2,176
+Invalid annotation lines: 0
+
+TEST:
+Images: 4,306
+Labels: 4,306
+Empty annotations: 2,005
+Smoke objects: 2,315
+Fire objects: 2,878
+Invalid annotation lines: 0
+
+IMAGE INTEGRITY:
+Missing image-label pairs: 0
+Unreadable images: 0
+
+DUPLICATE AUDIT:
+Images hashed: 21,527
+Hashing errors: 0
+Exact duplicate groups: 0
+Cross-partition exact duplicates: 0
+
+ANNOTATION CLEANING:
+Eight invalid annotation lines were corrected
+using bounding-box clipping.
+Original annotation files were backed up.
+
+LIMITATIONS:
+Near-duplicate images have not yet been checked.
+Dataset provenance and licensing still need verification.

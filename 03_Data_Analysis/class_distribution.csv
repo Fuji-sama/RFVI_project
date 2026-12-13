@@ -1,0 +1,4 @@
+Partition,Images avec objets,Annotations vides,Objets fumée,Objets feu,Lignes invalides
+train,7664,6458,7794,9638,0
+val,1724,1375,1756,2176,0
+test,2298,2005,2307,2878,8
